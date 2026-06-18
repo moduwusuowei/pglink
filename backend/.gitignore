@@ -1,0 +1,4 @@
+node_modules/
+logs/
+pglink.config.json
+*.log
